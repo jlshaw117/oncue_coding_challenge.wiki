@@ -16,7 +16,7 @@ column name        | data type  | details
 -------------------|------------|---------
 truck_id           | integer    | not null
 name_of_user       | string     | not null
-date_of_move       | date       | not null
+date_of_move       | string     | not null
 start_time         | float      | not null
 est_end_time       | float      | not null
 timestamp          | date       | not null
